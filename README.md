@@ -1,34 +1,29 @@
-[![Purav Parikh | Embedded systems and robotics at McMaster University. VoltSense simulation showing cell voltage recovering before current resumes.](voltsense.png)](https://github.com/purav-parikh/VoltSense)
+[![Purav Parikh | Embedded systems and robotics at McMaster University. VoltSense simulation showing cell voltage recovering before current resumes.](voltsense.png)](https://purav-parikh.github.io/puravparikhh.github.io/replay.html)
 
-I study engineering at **McMaster University** and founded **ByteForge PCs**, where I've built more than 20 custom computers around customers' budgets and workloads. My favorite part of embedded systems is figuring out how software should respond when hardware readings change.
+I'm a **McMaster Engineering student** and the founder of **ByteForge PCs**. I've built 20+ custom computers. These days I'm interested in how embedded software handles unreliable sensor readings.
 
-[LinkedIn](https://www.linkedin.com/in/puravpar/) · [Project repositories](https://github.com/purav-parikh?tab=repositories) · B.Eng. expected 2030
+[Portfolio](https://purav-parikh.github.io/puravparikhh.github.io/) · [LinkedIn](https://www.linkedin.com/in/puravpar/) · B.Eng. expected 2030
 
 ## [VoltSense](https://github.com/purav-parikh/VoltSense) · EV battery simulator
 
 **When a weak cell recovers, should the controller restart automatically?**
 
-I built a 12-cell simulator to test decisions like this without connecting a real battery. Python sends readings to a C++ controller ten times a second. A browser dashboard lets you change a sensor reading and watch the controller respond.
+[**Try the recorded simulation →**](https://purav-parikh.github.io/puravparikhh.github.io/replay.html) Select **Weak cell**, then **Restored**. Watch the current stay at zero even after cell 7 returns to 3.75 V.
 
-In the trace above, cell 7 drops from **3.75 V to 3.50 V**. The pack still reads 44.75 V, but the 250 mV gap between cells exceeds the simulator's 200 mV limit. Current falls from 2 A to zero.
+I built a Python model that sends 12 cell readings to a C++ controller at 10 Hz. A 250 mV gap trips the controller's 200 mV limit. It remembers the fault until an idle reset, then waits for a separate drive command.
 
-The interesting part comes next. The voltage recovers, yet current stays at zero. The controller remembers the trip until an operator resets it in idle and requests drive again.
-
-**Desktop verification** · 87/87 assertions passed, plus six edge-case tests. In 10 normal and 10 fault-injection trials, the simulation recorded no false or missed trips.
-
-[View the dashboard](https://github.com/purav-parikh/VoltSense/blob/main/Trip.png) · [Read the C++ controller](https://github.com/purav-parikh/VoltSense/blob/main/controller.h) · [Inspect the test scenarios](https://github.com/purav-parikh/VoltSense/blob/main/suite.py)
+The desktop simulation passed **87/87 assertions and six edge-case tests**. [Controller](https://github.com/purav-parikh/VoltSense/blob/main/controller.h) · [Test scenarios](https://github.com/purav-parikh/VoltSense/blob/main/suite.py)
 
 ## More projects
 
-| Project | What I built |
+| Project | What I worked on |
 | --- | --- |
-| [Robotic Warehouse](https://github.com/purav-parikh/Robotic-Warehouse) | Designed and prototyped a servo-driven gripper in Autodesk Inventor. My Python workflow turns barcode scans into QArm movements, invoices and CSV records. The demo runs without a robot. |
-| Laundry status monitor | Used an ESP32 and an MPU-6500 accelerometer to distinguish pauses from completed cycles. The monitor classified 19 of 20 tests correctly and sends a webhook when a cycle finishes. |
-| [Engineering Computing](https://github.com/purav-parikh/Engineering-Computing) | Built a Mancala engine, a grid-based battle game and a branching adventure in Python. [Nine tests](https://github.com/purav-parikh/Engineering-Computing/blob/main/test_projects.py) cover board logic, movement and input handling. |
+| [Robotic warehouse](https://purav-parikh.github.io/puravparikhh.github.io/gripper.html) | Produced dimensioned drawings for our team's rack-and-pinion gripper and wrote the [Python checkout function](https://github.com/purav-parikh/Robotic-Warehouse/blob/main/warehouse.py). The interactive case study explains why five earlier pickups were hard to repeat. |
+| [Laundry status monitor](https://purav-parikh.github.io/puravparikhh.github.io/#projects) | Used an ESP32 and MPU-6500 accelerometer to tell a pause from the end of a wash. The monitor classified 19 of 20 test cycles correctly and sends a webhook notification. |
+| [Engineering computing](https://github.com/purav-parikh/Engineering-Computing) | Built three Python games and added [nine tests](https://github.com/purav-parikh/Engineering-Computing/blob/main/test_projects.py), including 120 Mancala moves that check whether every token stays accounted for. |
 
 ## Teaching and teamwork
 
-- **South Milton Hackcup** · Taught Python to 250+ elementary students across 10+ schools and helped run a week-long hackathon for 500+ participants.
-- **Electric vehicle team** · Compared battery configurations, ran 25 system tests and repaired wiring faults ahead of competition track runs.
+I taught Python to **250+ students** across 10+ schools through South Milton Hackcup. On our electric vehicle team, I compared battery configurations, ran 25 system tests and repaired wiring faults before competition.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/puravpar/)
+[Experience](https://purav-parikh.github.io/puravparikhh.github.io/#experience) · [Get in touch](https://purav-parikh.github.io/puravparikhh.github.io/#contact)
