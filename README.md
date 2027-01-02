@@ -16,11 +16,11 @@ The Python model simulates 12 cells at 10 Hz. The desktop build passed **87 asse
 
 ## [Robotic warehouse](https://github.com/purav-parikh/Robotic-Warehouse) · QArm, Inventor and Python
 
-[**Watch the 70-second lab test**](https://purav-parikh.github.io/puravparikhh.github.io/gripper.html#lab) · [Explore the mechanism](https://purav-parikh.github.io/puravparikhh.github.io/gripper.html#story) · [Order processing](https://github.com/purav-parikh/Robotic-Warehouse/blob/main/warehouse.py)
+[**Watch the 70-second lab test**](https://purav-parikh-1p13.vercel.app/#testing) · [Explore the mechanism](https://purav-parikh-1p13.vercel.app/) · [Order processing](https://github.com/purav-parikh/Robotic-Warehouse/blob/main/warehouse.py)
 
-<a href="https://purav-parikh.github.io/puravparikhh.github.io/gripper.html#lab"><img src="https://purav-parikh.github.io/puravparikhh.github.io/grip.jpg" width="36%" alt="Rack-and-pinion gripper holding a rigid die"></a> <a href="https://purav-parikh.github.io/puravparikhh.github.io/gripper.html#lab"><img src="https://purav-parikh.github.io/puravparikhh.github.io/sponge.jpg" width="36%" alt="The same gripper picking up a soft sponge"></a>
+<a href="https://purav-parikh-1p13.vercel.app/#testing"><img src="https://purav-parikh.github.io/puravparikhh.github.io/grip.jpg" width="36%" alt="Rack-and-pinion gripper holding a rigid die"></a> <a href="https://purav-parikh-1p13.vercel.app/#testing"><img src="https://purav-parikh.github.io/puravparikhh.github.io/sponge.jpg" width="36%" alt="The same gripper picking up a soft sponge"></a>
 
-Our team used one servo to move two fingers around objects as different as a rigid die and a soft sponge. I produced the dimensioned drawings and wrote the Python checkout function that calculates totals and records orders across sessions.
+Our gripper uses one servo to move a single finger against a fixed finger, picking up objects as different as a rigid die and a soft sponge. I produced the dimensioned drawings and wrote the Python checkout function that calculates totals and records orders across sessions.
 
 ## Other work
 
